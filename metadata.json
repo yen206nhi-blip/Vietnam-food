@@ -1,0 +1,6 @@
+{
+  "name": "越南風味誌｜越式經典料理典藏圖鑑",
+  "description": "探索越南北中南三地經典料理、傳統香草與魚露工藝的繁體中文飲食文化典藏指南。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
